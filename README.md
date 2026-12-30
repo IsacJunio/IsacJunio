@@ -1,59 +1,54 @@
-# 👨🏽‍💻 Isac Junio
+# Olá, eu sou o Isac Junio 👋
 
-**`Desenvolvedor Web`**
+**Desenvolvedor Full-Stack • Automação & IA • Belo Horizonte, MG**
 
-Me chamo Isac Junio Ferreira Lima, tenho 18 anos e sou natural de Belo Horizonte-MG. Estou cursando o ensino medio 3 ano, estou fazendo curso de javascript já pensando no curso de go.Sou apaixonado por tecnologia e tenho portfólio "[IJ-Portolio](https://isacjunio.github.io/IJ-Portfolio/)",onde mostro meus projetos.
+[![Portfólio](https://img.shields.io/badge/Portfólio-isacjunio.com.br-0f172a?style=for-the-badge&logo=vercel&logoColor=white)](https://isacjunio.com.br/)
+[![Seguidores](https://custom-icon-badges.demolab.com/github/followers/IsacJunio?color=2563eb&labelColor=1e40af&style=for-the-badge&logo=github&label=Seguidores&logoColor=white)](https://github.com/IsacJunio?tab=followers)
+[![Estrelas](https://custom-icon-badges.demolab.com/github/stars/IsacJunio?color=16a34a&labelColor=15803d&style=for-the-badge&logo=star&label=Estrelas)](https://github.com/IsacJunio?tab=repositories&sort=stargazers)
 
-My name is Isac Junio Ferreira Lima, I'm 18 years old, and I'm from Belo Horizonte, Brazil. I'm currently in my third year of high school and taking a JavaScript course, already planning to study Go next. I'm passionate about technology and have a portfolio "[IJ-Portolio](https://isacjunio.github.io/IJ-Portfolio/)" where I showcase my projects.
+---
 
+### Sobre mim
 
+Sou desenvolvedor de **Belo Horizonte - MG**, focado na construção de aplicações web full-stack, sistemas de automação e ferramentas integradas com Inteligência Artificial.
 
-<p align="left">
-    <a href="https://github.com/IsacJunio?tab=repositories&sort=stargazers">
-        <img 
-            alt="Total de estrelas" 
-            title="Total de estrelas GitHub" 
-            src="https://custom-icon-badges.demolab.com/github/stars/IsacJunio?color=55960c&style=for-the-badge&labelColor=488207&logo=star&label=estrelas"
-        />
-    </a>
-    <a href="https://github.com/IsacJunio?tab=followers">
-        <img 
-            alt="Seguidores" 
-            title="Me siga no GitHub" 
-            src="https://custom-icon-badges.demolab.com/github/followers/IsacJunio?color=236ad3&labelColor=1155ba&style=for-the-badge&logo=github&label=Seguidores&logoColor=white"
-        />
-    </a>
+Gosto de tirar ideias do papel de ponta a ponta — da interface ao backend, passando por pipelines automatizados, testes e deploy contínuo.
+
+- 🌐 **Portfólio:** [isacjunio.com.br](https://isacjunio.com.br/)
+- 🧠 **Foco atual:** TypeScript, React, Node.js, Python e automações com IA
+- ⚡ **Interesses:** Arquitetura de software, produtividade, agentes autônomos e desenvolvimento de produtos digitais
+
+---
+
+### Projeto em destaque
+
+| Projeto | Descrição | Stack | Links |
+| :--- | :--- | :--- | :--- |
+| **Núcleo Digital** | Portal editorial de tecnologia automatizado (IA, Bancos de Dados e Informática) com curadoria verificada, validação automática de links e testes. | TypeScript, Vite, Vitest, Vercel | [Código](https://github.com/IsacJunio/nucleo-digital) • [Ao vivo](https://nucleo-digital-orpin.vercel.app) |
+
+---
+
+### Tecnologias & Ferramentas
+
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=ts,js,react,vite,tailwind,nodejs,express,python,prisma,mongodb,vitest,vercel,git,github,linux&perline=8" alt="Tecnologias e ferramentas" />
+  </a>
 </p>
 
 ---
 
-### 🤖 Linguagens e Tecnologias
+### Estatísticas
 
 <p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=mongodb,prisma,express,js,react,vite,html,css,git,github,linux" />
-  </a>
-</p>
-
-<br/>
-<br/>
-
-### 📊 Estatísticas
-
-<p>
-  <img 
-    align="left" 
-    alt="GitHub Stats" 
-    height="200" 
-    style="padding-right: 10px;" 
-    src="https://github-readme-stats.vercel.app/api?username=IsacJunio&show_icons=true&theme=tokyonight&include_all_commits=true&locale=pt-br" 
+  <img
+    alt="Estatísticas do GitHub de Isac Junio"
+    height="180"
+    src="https://github-readme-stats.vercel.app/api?username=IsacJunio&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&locale=pt-br"
   />
-
-<img 
-      align="left" 
-      alt="GitHub Stats" 
-      height="200" 
-      src="https://github-readme-stats.vercel.app/api/top-langs/?username=IsacJunio&theme=tokyonight&layout=compact&custom_title=Tecnologias&langs_count=9" 
+  <img
+    alt="Linguagens mais usadas por Isac Junio"
+    height="180"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=IsacJunio&theme=tokyonight&hide_border=true&layout=compact&custom_title=Principais%20Linguagens&langs_count=8"
   />
-
 </p>
